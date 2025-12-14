@@ -1,0 +1,10 @@
+# Ignore data + outputs (keep code only)
+raw/
+archive_*/
+processed_yolo/
+splits/
+eda/
+runs/
+*.zip
+*.pt
+*.cache
