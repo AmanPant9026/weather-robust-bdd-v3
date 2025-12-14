@@ -1,10 +1,8 @@
-# Ignore data + outputs (keep code only)
+# don't upload data
 raw/
-archive_*/
+archive_1_extracted/
 processed_yolo/
-splits/
-eda/
 runs/
+eda/
+splits/
 *.zip
-*.pt
-*.cache
